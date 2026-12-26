@@ -1,0 +1,48 @@
+{
+  "Name": "MatrixDreamSynth",
+  "Version": "1.0.5",
+  "Factory Info": {
+    "Vendor": "William Ashley Music",
+    "URL": "www.williamashley.music",
+    "E-Mail": "contact@williamashley.music",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB57414D414D445331",
+      "Category": "Audio Module Class",
+      "Name": "MatrixDreamSynth",
+      "Vendor": "William Ashley Music",
+      "Version": "1.0.5",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD57414D414D445331",
+      "Category": "Component Controller Class",
+      "Name": "MatrixDreamSynth",
+      "Vendor": "William Ashley Music",
+      "Version": "1.0.5",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
